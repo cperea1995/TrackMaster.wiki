@@ -4,3 +4,5 @@ TrackMaster lets anyone from beginner to expert create tracks in a fun, easy and
 * JavaScript - Used for all Logic
 * Tone.js - API for audio manipulation
 * Three.js - API for 3D modeling
+
+![](https://wireframe.cc/KS1JzU)
